@@ -4,4 +4,3 @@ dist
 *.local
 .env
 .claude/
-CLAUDE.md
