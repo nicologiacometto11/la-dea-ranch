@@ -36,4 +36,4 @@ Alcune regole sui contenuti:
 
 Ogni push su `main` pubblica il sito su GitHub Pages (`.github/workflows/deploy.yml`).
 
-Il percorso base `/la-dea-ranch/` è impostato in `vite.config.js`. Con un dominio proprio vanno aggiornati anche altri file: l'elenco è in `CLAUDE.md`, sezione "Dominio".
+Il percorso base `/la-dea-ranch/` è impostato in `vite.config.js`. Con un dominio proprio va cambiato, e vanno aggiornati gli indirizzi in `index.html`, `public/sitemap.xml`, `public/robots.txt` e `public/404.html`.
