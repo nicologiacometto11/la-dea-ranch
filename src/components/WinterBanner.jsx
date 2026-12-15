@@ -6,7 +6,7 @@ export default function WinterBanner() {
   return (
     <div className="banner">
       <div className="container banner__inner">
-        <p><strong>{w.title}</strong> · {w.period}</p>
+        <p><span aria-hidden="true">🎄 </span><strong>{w.title}</strong> · {w.period}</p>
         <div className="banner__links">
           <a href="#winter-camp">Scopri di più</a>
           <a className="banner__call" href={site.phoneHref}>Chiama Tabata</a>

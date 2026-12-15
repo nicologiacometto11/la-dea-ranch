@@ -120,7 +120,14 @@ a { color: var(--accent); }
 .card__num { display: block; font-family: var(--font-head); font-size: 2rem; color: var(--gold); font-weight: 700; line-height: 1; margin-bottom: .75rem; }
 
 /* Banner Winter Camp */
-.banner { background: var(--accent-deep); color: #fff; font-size: .95rem; }
+.banner {
+  color: #fff; font-size: .95rem;
+  /* fiocchi di neve (puntini bianchi) su un rosso natalizio */
+  background:
+    radial-gradient(circle, rgba(255,255,255,.85) 1.4px, transparent 2px) 0 0 / 46px 46px,
+    radial-gradient(circle, rgba(255,255,255,.55) 1px, transparent 1.6px) 23px 23px / 46px 46px,
+    linear-gradient(90deg, #7a1424, #a8202f 50%, #7a1424);
+}
 .banner__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .4rem 1.25rem; padding: .55rem 0; text-align: center; }
 .banner p { margin: 0; }
 .banner__links { display: flex; gap: .5rem 1rem; align-items: center; }
