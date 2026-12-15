@@ -13,7 +13,7 @@ export default function Hero() {
           <p className="hero__sub">{hero.subtitle}</p>
           <div className="hero__ctas">
             {hero.ctas.map((c) => (
-              <a key={c.label} className={c.primary ? 'btn' : 'btn btn--ghost'} href={c.href}>{c.label}</a>
+              <a key={c.label} className={c.primary ? 'btn' : 'btn btn--ghost'} href={c.href} {...(c.external && { target: '_blank', rel: 'noopener' })}>{c.label}</a>
             ))}
           </div>
           <ul className="chips">

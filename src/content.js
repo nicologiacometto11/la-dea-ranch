@@ -19,6 +19,13 @@ export const site = {
   mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Via+San+Gillio+31+10040+Val+della+Torre+TO',
 }
 
+// Prenotazioni online con Slotto: indirizzo della pagina pubblica del ranch (https://slotto.eu/<nome>).
+// TODO: finché è vuoto il pulsante "Prenota online" non compare.
+export const booking = {
+  url: '',
+  label: 'Prenota online',
+}
+
 export const photos = {
   pascolo: { src: img('pascolo.webp'), alt: 'Cavalli al pascolo nel prato del ranch' },
   pony: { src: img('pony-amiche.webp'), alt: 'Due ragazze in sella a due pony, mano nella mano, in un prato' },
@@ -41,7 +48,8 @@ export const hero = {
   title: 'La Dea Ranch',
   subtitle: 'Un modo nuovo di vivere il cavallo: si impara, si gioca e si sta all’aria aperta. Vieni a conoscerci.',
   ctas: [
-    { label: 'Vieni a trovarci', href: '#contatti', primary: true },
+    ...(booking.url ? [{ label: booking.label, href: booking.url, primary: true, external: true }] : []),
+    { label: 'Vieni a trovarci', href: '#contatti', primary: !booking.url },
     { label: 'Scopri le attività', href: '#centro-ippico' },
   ],
   highlights: ['Adulti e bambini', 'Pony games', 'Passeggiate a cavallo', 'Campi stagionali'],
