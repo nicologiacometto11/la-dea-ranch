@@ -12,6 +12,7 @@ export const site = {
   // Numero dalla locandina del Winter Camp (referente: Tabata), confermato valido per tutto
   phone: '346 3629775',
   phoneHref: 'tel:+393463629775',
+  whatsappHref: 'https://wa.me/393463629775',
   // TODO: orari di apertura, P.IVA
   email: 'az.agr.ladea@gmail.com',
   instagram: 'https://www.instagram.com/ladearanch/',

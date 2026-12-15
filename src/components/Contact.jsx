@@ -19,6 +19,7 @@ export default function Contact() {
             <p>{site.phone}<br />{site.email}</p>
             <div className="btn-row">
               <a className="btn btn--solid" href={site.phoneHref}>Chiama ora</a>
+              <a className="btn btn--solid" href={site.whatsappHref} target="_blank" rel="noopener">WhatsApp</a>
               <a className="btn btn--solid" href={`mailto:${site.email}`}>Scrivi una mail</a>
             </div>
           </article>
