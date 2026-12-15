@@ -152,7 +152,41 @@ a { color: var(--accent); }
 .note { font-style: italic; opacity: .85; margin: .75rem 0 0; }
 .winter .btn--solid { background: var(--gold); color: var(--accent-deep); margin-top: 1.5rem; }
 
-.footer { padding: 2rem 0; text-align: center; color: var(--muted); font-size: .9rem; }
+/* Onde tra le sezioni: ogni sezione (tranne la prima) disegna il proprio colore con un bordo ondulato sopra */
+.section, .footer { position: relative; }
+.section + .section::before, .footer::before {
+  content: ''; position: absolute; left: 0; right: 0; top: -59px; height: 60px; pointer-events: none;
+  background: var(--wave-color, var(--bg));
+  --onda: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 80' preserveAspectRatio='none'%3E%3Cpath d='M0,40 C240,90 480,0 720,30 C960,60 1200,90 1440,30 L1440,80 L0,80 Z'/%3E%3C/svg%3E");
+  -webkit-mask: var(--onda) bottom / 100% 100% no-repeat; mask: var(--onda) bottom / 100% 100% no-repeat;
+}
+@media (max-width: 799px) { .section + .section::before, .footer::before { top: -35px; height: 36px; } }
+.section--alt { --wave-color: var(--bg-alt); }
+.winter { --wave-color: #33234d; }
+.footer { --wave-color: var(--accent-deep); }
+
+/* Texture leggera di ferri di cavallo sulle sezioni lilla */
+.section--alt {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' fill='none' stroke='%235a3e7a' stroke-opacity='.07' stroke-width='1.1' stroke-linejoin='round'%3E%3Cg transform='translate(22 24) rotate(-22 12 12) scale(1.7)'%3E%3Cpath d='M6.5 3.5C4.5 6 4 8.5 4 11a8 8 0 0 0 16 0c0-2.5-.5-5-2.5-7.5l-2.4 1.2c1.2 1.8 1.6 3.5 1.6 5.2a4.7 4.7 0 0 1-9.4 0c0-1.7.4-3.4 1.6-5.2z'/%3E%3C/g%3E%3Cg transform='translate(102 98) rotate(28 12 12) scale(1.4)'%3E%3Cpath d='M6.5 3.5C4.5 6 4 8.5 4 11a8 8 0 0 0 16 0c0-2.5-.5-5-2.5-7.5l-2.4 1.2c1.2 1.8 1.6 3.5 1.6 5.2a4.7 4.7 0 0 1-9.4 0c0-1.7.4-3.4 1.6-5.2z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Footer scuro */
+.footer { background: var(--accent-deep); color: rgba(255,255,255,.85); font-size: .95rem; padding: clamp(3rem, 7vw, 4.5rem) 0 1.5rem; margin-top: -1px; }
+.footer a { color: #fff; text-decoration: none; }
+.footer a:hover { color: var(--gold); text-decoration: underline; }
+.footer :focus-visible { outline-color: var(--gold); }
+.footer__grid { display: grid; gap: 2rem; grid-template-columns: 1fr; }
+@media (min-width: 700px) { .footer__grid { grid-template-columns: 1.4fr 1fr 1.2fr 1fr; gap: 2.5rem; } }
+.footer__brand { display: flex; gap: 1rem; align-items: flex-start; }
+.footer__brand img { width: 56px; height: 56px; border-radius: 50%; background: #fff; padding: 2px; flex: none; }
+.footer__brand strong { font-family: var(--font-head); font-size: 1.25rem; color: #fff; }
+.footer__brand p { margin: .25rem 0 0; }
+.footer__title { font-family: var(--font-body); font-size: .8rem; text-transform: uppercase; letter-spacing: .12em; color: var(--gold); margin: 0 0 .75rem; }
+.footer__title::after { display: none; }
+.footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .1rem; }
+.footer li a { display: inline-block; padding: .3rem 0; }
+.footer__bottom { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid rgba(255,255,255,.18); font-size: .85rem; text-align: center; }
+.footer__bottom p { margin: 0; }
 
 /* Animazioni */
 .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease; transition-delay: calc(var(--i, 0) * 120ms); }
