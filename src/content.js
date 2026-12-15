@@ -21,9 +21,10 @@ export const site = {
 }
 
 // Prenotazioni online con Slotto: indirizzo della pagina pubblica del ranch (https://slotto.eu/<nome>).
-// TODO: finché è vuoto il pulsante "Prenota online" non compare.
+// TODO: l'attività non è ancora registrata su Slotto, quindi questo indirizzo (nome ipotizzato) oggi mostra "pagina non trovata".
+// Va verificato e corretto appena il ranch è registrato. Se si svuota il valore il pulsante sparisce.
 export const booking = {
-  url: '',
+  url: 'https://slotto.eu/ladearanch',
   label: 'Prenota online',
 }
 
@@ -100,6 +101,9 @@ export const winterCamp = {
   activities: ['Attività con i pony', 'Laboratori natalizi', 'Aiuto compiti'],
   note: 'Portare il pranzo al sacco.',
   info: 'Per informazioni: Tabata',
+  // Il banner in cima al sito sparisce da solo a questa data (primo giorno senza banner)
+  period: 'dal 23 dicembre al 5 gennaio',
+  bannerUntil: '2027-01-06',
   flyer: { src: img('winter-camp-2026-27.webp'), alt: 'Locandina del Winter Camp 2026/27 de La Dea Ranch' },
 }
 

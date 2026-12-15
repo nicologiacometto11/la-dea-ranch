@@ -119,6 +119,14 @@ a { color: var(--accent); }
 .card p { color: var(--muted); margin: 0 0 .5rem; }
 .card__num { display: block; font-family: var(--font-head); font-size: 2rem; color: var(--gold); font-weight: 700; line-height: 1; margin-bottom: .75rem; }
 
+/* Banner Winter Camp */
+.banner { background: var(--accent-deep); color: #fff; font-size: .95rem; }
+.banner__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .4rem 1.25rem; padding: .55rem 0; text-align: center; }
+.banner p { margin: 0; }
+.banner__links { display: flex; gap: .5rem 1rem; align-items: center; }
+.banner a { color: #fff; font-weight: 600; }
+.banner__call { background: var(--gold); color: var(--accent-deep) !important; padding: .35rem .9rem; border-radius: 999px; text-decoration: none; }
+
 /* Winter Camp */
 .winter { background: linear-gradient(160deg, var(--accent-deep), #44305f); color: #fff; }
 .winter h2 { color: #fff; }
