@@ -70,9 +70,9 @@ export const horseCenter = {
   intro: 'Lezioni, giochi e passeggiate per ogni età e ogni livello. Si parte da zero e ci si diverte fin dal primo giorno.',
   image: photos.lezione,
   services: [
-    { title: 'Lezioni di equitazione', text: 'Per adulti e bambini.' },
-    { title: 'Pony games e scuola pony', text: 'Per i più piccoli: si impara giocando, tra pony e nuovi amici.' },
-    { title: 'Passeggiate a cavallo', text: 'Nella natura intorno al ranch, per staccare dalla routine.' },
+    { icon: 'ferro', title: 'Lezioni di equitazione', text: 'Per adulti e bambini.' },
+    { icon: 'bandiera', title: 'Pony games e scuola pony', text: 'Per i più piccoli: si impara giocando, tra pony e nuovi amici.' },
+    { icon: 'monti', title: 'Passeggiate a cavallo', text: 'Nella natura intorno al ranch, per staccare dalla routine.' },
   ],
 }
 
@@ -82,10 +82,10 @@ export const farm = {
   title: 'Azienda agricola',
   intro: 'Oltre al maneggio siamo anche azienda agricola: la nostra giornata ruota attorno ai cavalli e alla vita all’aria aperta.',
   products: [
-    { title: 'Allevamento', text: 'Nascita, crescita e cura quotidiana di cavalli e pony.' },
-    { title: 'Pensione cavalli', text: 'Accoglienza e cura per i cavalli dei proprietari.' },
-    { title: 'Addestramento e rieducazione', text: 'Lavoro con i cavalli, dal giovane da addestrare a quello da recuperare.' },
-    { title: 'Campi e laboratori', text: 'Giornate stagionali per bambini, con attività con i pony e laboratori.' },
+    { icon: 'cuore', title: 'Allevamento', text: 'Nascita, crescita e cura quotidiana di cavalli e pony.' },
+    { icon: 'casa', title: 'Pensione cavalli', text: 'Accoglienza e cura per i cavalli dei proprietari.' },
+    { icon: 'ciclo', title: 'Addestramento e rieducazione', text: 'Lavoro con i cavalli, dal giovane da addestrare a quello da recuperare.' },
+    { icon: 'sole', title: 'Campi e laboratori', text: 'Giornate stagionali per bambini, con attività con i pony e laboratori.' },
   ],
 }
 
