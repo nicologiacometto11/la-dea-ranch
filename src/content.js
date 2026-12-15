@@ -21,10 +21,10 @@ export const site = {
 }
 
 // Prenotazioni online con Slotto: indirizzo della pagina pubblica del ranch (https://slotto.eu/<nome>).
-// TODO: l'attività non è ancora registrata su Slotto, quindi questo indirizzo (nome ipotizzato) oggi mostra "pagina non trovata".
-// Va verificato e corretto appena il ranch è registrato. Se si svuota il valore il pulsante sparisce.
+// TODO: per ora porta alla pagina vetrina di Slotto, perché il ranch non è ancora registrato.
+// Appena c'è la sua pagina (https://slotto.eu/<nome>) va messa qui. Se si svuota il valore il pulsante sparisce.
 export const booking = {
-  url: 'https://slotto.eu/ladearanch',
+  url: 'https://slotto.eu/',
   label: 'Prenota online',
 }
 
