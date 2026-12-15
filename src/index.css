@@ -120,7 +120,7 @@ a { color: var(--accent); }
 .card:hover { transform: translateY(-4px); }
 .card h3 { color: var(--accent-deep); font-size: 1.25rem; }
 .card p { color: var(--muted); margin: 0 0 .5rem; }
-.card__icon { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); margin-bottom: .9rem; }
+.card__icon { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--accent-soft); color: var(--accent-deep); margin-bottom: .9rem; }
 .card__num { display: block; font-family: var(--font-head); font-size: 2rem; color: var(--gold); font-weight: 700; line-height: 1; margin-bottom: .75rem; }
 
 /* Banner Winter Camp */
